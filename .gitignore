@@ -1,0 +1,10 @@
+# Sensitive data
+config.json
+
+# Screenshots for the instructor
+screenshots/
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
